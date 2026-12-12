@@ -6,14 +6,14 @@
     "options": {
         "version": {
             "type": "string",
-            "proposals": ["latest", "0.15.1"],
+            "proposals": ["0.15.1"],
             "default": "0.15.1",
-            "description": "Typst release to install, or `latest` to resolve the newest release at build time."
+            "description": "Typst release to install. Only versions whose SHA-256 digests are listed in install.sh can be installed."
         },
         "installTypstyle": {
             "type": "boolean",
             "default": true,
-            "description": "Also install the `typstyle` formatter, which the tinymist VS Code extension uses to format Typst source."
+            "description": "Also install the `typstyle` formatter (the release matching `version`), which the tinymist VS Code extension uses to format Typst source."
         }
     },
     "installsAfter": ["ghcr.io/devcontainers/features/common-utils"]
