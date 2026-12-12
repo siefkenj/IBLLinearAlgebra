@@ -65,6 +65,11 @@ jobs:
             image: oscarlevin/pretext:small
 
         steps:
+            # The image ships an old pretext (2.19.x) that can't parse the
+            # current Runestone services file, so upgrade it first.
+            - name: Upgrade pretext
+              run: pip install --upgrade pretext
+
             - name: Echo pretext version
               run: pretext support
 
